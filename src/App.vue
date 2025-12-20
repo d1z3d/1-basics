@@ -1,10 +1,22 @@
 <script setup>
-const dateT = new Intl.DateTimeFormat('ru-RU').format(new Date())
+import Button from './components/Button.vue'
+import Header from './components/Header.vue'
 </script>
 
 <template>
-  <h1>hello</h1>
-  <p>{{ dateT }}</p>
+  <Header />
+  <div class="content">
+    <Button>Начать игру</Button>
+  </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+.content {
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1440px;
+  height: 100vh;
+}
+</style>
