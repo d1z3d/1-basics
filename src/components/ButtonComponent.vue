@@ -27,5 +27,6 @@
 }
 .button:hover {
   cursor: pointer;
+  background: #006fcb;
 }
 </style>
